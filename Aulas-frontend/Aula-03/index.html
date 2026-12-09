@@ -3,71 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aula 03 - Programador de sistemas</title>
+    <title>HTML Semantico</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <h1>Comandos Essênciais</h1>
+<body class="corpo-semantico">
+    <header class="cabecalho">
+        <a href="#" class="contato-cabecalho">Contato</a>
+        <nav class="navegacao-cabecalho">
+            <ul class="lista-navegacao">
+                <li>
+                    <a href="#" class="link-navegacao">Serviços</a>
+                </li>
+                <li>
+                    <a href="#" class="link-navegacao">Portifólio</a>
+                </li>
+                <li>
+                    <a href="#" class="link-navegacao">Equipe</a>
+                </li>
+                <li>
+                    <a href="#" class="link-navegacao">Blog</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
     
-    <hr>
+    <main class="corpo-principal">
+        <section class="hero-principal">
+            <div class="texto-hero">
+                <h1 class="titulo-hero"><span class="destaque-titulo">Senac PR</span> - São José dos Pinhais</h1>
+                <p class="paragrafo-hero">Estão abertas as inscrições para cursos técnicos, de graduação e de pós-graduação (até 15 de janeiro de 2027), com um desconto de 80% na primeira parcela, como parte da campanha de 80 anos da instituição. Também foram anunciados cursos gratuitos por meio do Programa Senac de Gratuidade (PSG), além de vagas abertas para cursos técnicos em 2027.</p>
+                <div class="divisao-contato-hero">
+                    <a href="#" class="contato-hero">Entre em contato</a>
+                </div>
+            </div>
+            <div>
+                <div class="imagem-hero">
+                    <img class="foto-hero" src="https://www.pr.senac.br/cursos/cursos_images/m/tecnico_em_informatica_263903901.jpg" alt="Tecnico em informatica 2027">
+                </div>
+            </div>
+        </section>
+    </main>
 
-    <h3>Comandos do sistema</h3>
-    <ul>
-        <li>
-            <code>cd &lt; Pasta-Desejada &gt;</code> 
-        </li>
-        <li>
-            <dd>
-                O comando CD é utilizado para acessar pastas
-            </dd>
-        </li>
+    <footer>
 
-        <li>
-            <code>cd &lt; .. &gt;</code>
-        </li>
-        <li>
-            O comando cd .. é utilizado para voltar uma pasta
-        </li>
-
-        <li>
-            <code>cls</code>
-        </li>
-        <li>O comando cls limpa o terminal do windowns</li>
-    </ul>
-
-    <hr>
-
-    <h3>Comandos do git</h3>
-    <ol>
-        <li>
-            <code>git init:</code> <br>
-            O comando 'git init' inicializa um repositorio;
-        </li>
-
-        <li>
-            <code>git add:</code> <br>
-            O comando 'git add' seleciona os arquivos desejados a serem commitados. <code>git add .</code> adiciona todos os arquivos da pasta
-        </li>
-
-        <li>
-            <code>git commit -m "mensagem ou contexto"</code> <br>
-            O comando 'git commit' é usado para enviar/salvar um  novo versionamento de codigo/arquivo. O -m possiblita adicionar uma mensagem
-        </li>
-
-        <li>
-            <code>git branch</code> <br>
-            O comando 'git branch' serve para verificar e mudar de ramificação dentro do repositório
-        </li>
-
-        <li>
-            <code>git remote add origin</code> <br>
-            Cria vinculo do repositorio local com o repositorio na nuvem.
-        </li>
-
-        <li>
-            <code>git push</code> <br>
-            Envia as alterações do repositorio local para a nuvem.
-        </li>
-    </ol>
+    </footer>
 </body>
 </html>
