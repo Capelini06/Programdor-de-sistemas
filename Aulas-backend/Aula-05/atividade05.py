@@ -13,12 +13,12 @@ class Aluno:
     
     def __str__(self):
         texto = ""
-        for i, nota in enumerate(self.notas, start=1):
+        for i, nota in enumerate(self.notas):
             texto += f"Nota {i}: {nota}\n"
         texto += f"Media: {self.calcularMedia():.2f}"
         return texto
 
-for i in range(1, 4):
+for i in range(4):
     dar_nota = Aluno(float(input("diga a nota do aluno: ")))
 
 
