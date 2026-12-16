@@ -20,11 +20,10 @@ class Aluno:
         texto = "";
         texto += f"{self.nome}  |   Media: {self.calcularMedia():.2f}   |   "
         if(self.calcularFalta() > 0):
-            texto += f"Situação: Reprovado  |   Falta {self.calcularFalta():.2f} pontos para passar"
+            texto += f"Situação: Reprovado  |  Falta {self.calcularFalta():.2f} pontos para passar"
         else:
             texto += "Situação: Aprovado"
         return texto
-
     @classmethod
     def listarTodos(cls):
         return list(cls._alunos)
