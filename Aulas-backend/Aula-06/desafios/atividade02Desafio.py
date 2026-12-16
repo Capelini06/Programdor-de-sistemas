@@ -20,7 +20,7 @@ class Aluno:
         texto = "";
         texto += f"{self.nome}  |   Media: {self.calcularMedia():.2f}   |   "
         if(self.calcularFalta() > 0):
-            texto += f"Situação: Reprovado  |   Falta {self.calcularFalta()} pontos para passar"
+            texto += f"Situação: Reprovado  |   Falta {self.calcularFalta():.2f} pontos para passar"
         else:
             texto += "Situação: Aprovado"
         return texto
@@ -32,14 +32,10 @@ class Aluno:
 qtaAlunos = int(input("Quantos alunos voce quer colocar as notas: "))
 
 for i in range(qtaAlunos):
-    aluno01 = Aluno()
     nome = input("Nome do aluno: ")
-    for i in range(4):
-        aluno01.darNota(float(input(f"Adicionar nota: ")))
-
-a1 = Aluno("Ana", [8.5, 9.0, 7.5])
-a2 = Aluno("Bruno", [6.0, 7.0, 8.0])
-a3 = Aluno("Carla")
+    aluno = Aluno(nome)
+    for j in range(4):
+        aluno.darNota(float(input(f"Nota {j + 1} de {nome}: ")))
 
 for aluno in Aluno.listarTodos():
     print(aluno)
