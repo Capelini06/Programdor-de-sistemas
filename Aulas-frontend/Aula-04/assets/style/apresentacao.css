@@ -1,0 +1,68 @@
+.sessao-apresentacao {
+    display: flex;
+    padding: 120px 24px;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: justify;
+    gap: 25px;
+    background-color: #ff7b00;;
+}
+
+.topicos-apresentacao {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 120px 80px;
+    align-items: flex-start;
+    text-align: justify;
+}
+
+.titulo-apresentacao{
+    font-size: 50px;
+    font-weight: 800;
+    letter-spacing: -0.02rem;
+    line-height: 1.1;
+    color: #043563;
+    letter-spacing: 1.5px;
+}
+
+.paragrafo-apresentacao {
+    color: #000;
+    font-size: 18px;
+    line-height: 1.1;
+    font-weight: 400;
+    font-family: var(--fonte-Montserrat);
+    text-align: justify;
+}
+
+.div-imagem-apresentacao {
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    height: 60%;
+    background-color: var(--cor-fundo-branco);
+}
+
+.imagem-apresentacao {
+    border-radius: 24px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border: 12px solid var(--texto-branco);
+    box-shadow: var(--sombra);
+    width: auto;
+}
+
+.icon {
+    width: 30px;
+    height: auto;
+}
+
+.topico-apresentacao {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 18px;
+    line-height: 1.5;
+}

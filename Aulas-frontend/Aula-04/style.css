@@ -1,0 +1,29 @@
+@import url("assets/style/header.css");
+@import url("assets/style/hero.css");
+@import url("./assets/style/apresentacao.css");
+@import url("./assets/style/footer.css");
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --cor-fundo-branca: #ebecee;
+    --cor-fundo-azul: #000b83;
+    
+    --texto-branco: #ebecee;
+    --texto-azul-destaque: #84bdf3;
+
+    --fonte-Montserrat: "Montserrat", sans-serif;
+    --fonte-josefin: "Josefin Sans", sans-serif;
+
+    --sombra: 0 10px 20px rgba(0, 0, 0, 0.80)
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.corpo-semantico{
+    background-color: var(--cor-fundo-branca);
+    font-family: var(--fonte-josefin);
+}
